@@ -19,7 +19,7 @@
  
 # **Features:**
 
-Task 1:
+### **Task 1:**
 
 Create an employee class with data members for count of employees and salaries.
 
@@ -37,15 +37,19 @@ print the number of employees and details, average salary.
 ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP3/Documentation/Employee%20details.PNG)
 
 
-Task 2:
+### **Task 2:**
 
 Using beautifulsoup library we perform webscraping to a html page
 To access the title, links and any data of a page using html tags and its attributes, we can store the data and manipulate the data.
 
-Output for webscraping:
+### **Output for webscraping:**
 
-Task 3:
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP3/Documentation/webscraping.PNG)
+
+### **Task 3:**
 
 Using numpy library can be used to display the random numbers and it is also used to do arithmetic operations, logical operations, replace/reshape, matrix display, sort, index.
 
-Output for random number and replace max number by 0:
+### **Output for random number and replace max number by 0:**
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP3/Documentation/numpy.PNG)
