@@ -94,6 +94,31 @@ print the number of employees and details, average salary.
 Using beautifulsoup library we perform webscraping to a html page
 To access the title, links and any data of a page using html tags and its attributes, we can store the data and manipulate the data.
 
+**CODE:**
+
+`import requests`
+`from bs4 import BeautifulSoup`
+
+`#getting the web content`
+`html_doc = requests.get('https://en.wikipedia.org/wiki/Deep_learning')`
+
+`#scrapping content using BeautifulSoup`
+`soup = BeautifulSoup(html_doc.text, 'html.parser')`
+`title = soup.title.string`
+`links = []`
+`for link in soup.find_all('a'):`
+    `links.append(link.get('href'))`
+
+`#write in a file`
+`with open('webscraping.txt', 'w') as f:`
+    `f.write("Title: " + title + "\n")`
+    `f.write("Links: " + "\n")`
+    `for link in links:`
+        `f.write("Link: " + str(link) + "\n")`
+
+`print("webscraping txt is created and data is stored")`
+
+
 ### **Output for webscraping:**
 
 ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP3/Documentation/webscraping.PNG)
