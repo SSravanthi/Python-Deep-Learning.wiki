@@ -181,7 +181,7 @@ Using SVM linear, for the same dataset we are showing the accuracy values for tr
 
 ### **Output:**
 
-https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP4/Documentation/SVM%20Linear.PNG
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP4/Documentation/SVM%20Linear.PNG)
 
 ### **Task 4:**
 
@@ -249,11 +249,11 @@ we can say SVM Linear is performing better than Naive Bayes theorem. Naive Bayes
 
 SVM Linear is likely to perform better for linear datasets. But in reality we cannot have all the datasets as linear. RBF is the better option to work with nonlinearity datasets and linearity dataset. For the given dataset, RBF kernel was showing better performance rather than SVM Linear.
 
-Conclusion:
+## **Conclusion:**
 
 SVM is performing better than the Naive Bayes algorithm.
 
-**References:**
+## **References:**
 
 [https://www.python-course.eu/naive_bayes_classifier_scikit.php](https://www.python-course.eu/naive_bayes_classifier_scikit.php)
 
