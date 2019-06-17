@@ -20,7 +20,7 @@ To develop a data model for the given glass.csv dataset using machine learning a
 
 * pycharm
 
-* download libraries numpy and beautifulsoup
+* download libraries pandas, scikit
  
 # **Features:**
 
