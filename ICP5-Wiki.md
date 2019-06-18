@@ -92,4 +92,12 @@ https://umkc.box.com/s/ohp4ys6b1gv1qa8wxh7infnzw13vjeso
 
 ## **References:**
 
+https://towardsdatascience.com/linear-regression-with-example-8daf6205bd49
+
+https://www.dataquest.io/blog/kaggle-getting-started/
+
+https://en.wikipedia.org/wiki/Linear_regression
+
+https://towardsdatascience.com/linear-regression-detailed-view-ea73175f6e86
+
 
