@@ -71,7 +71,9 @@ we are displaying the graph as scatterplot for both considering zscore, since it
 
 ### **Output screenshot:**
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP5/Documentation/task1-figure1.PNG)
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP5/Documentation/task1-figure2.PNG)
 
 
 ### **Task 2:**
@@ -175,7 +177,16 @@ we are displaying the graph as scatterplot for both considering zscore, since it
 
 ### **Output:**
 
+correlation output
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP5/Documentation/Task2-correlation.PNG)
+
+Null values, R^2 and RMSE Output
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP5/Documentation/Task2-Nullcount%20and%20RMSE.PNG)
+
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP5/Documentation/Task2-figure1.PNG)
 
 ## **Conclusion:**
 
