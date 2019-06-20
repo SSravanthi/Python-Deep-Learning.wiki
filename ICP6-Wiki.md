@@ -1,5 +1,10 @@
 Module-1 ICP6
 
+Problem Statement:
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP6/Documentation/icp.PNG)
+
+Output:
 
 ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/ICP6/Documentation/Kmeans%20elbow.PNG)
 
