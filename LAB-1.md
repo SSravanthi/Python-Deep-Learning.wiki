@@ -9,35 +9,52 @@
 * Thoshitha Movva – 26
 ***
 
+**Introduction**
 
-
-Introduction
 This lab report is about the Python basic topics like dictionaries, tuples, sets, lists and OOPS concepts along with machine learning concepts such as Supervised classifications (Naïve Bayes, SVM ,KNN), Regression models like Linear Regression and Multiple Regression, Unsupervised (K-Means Clustering).
 
-Objective
+**Objective**
+
 To create exposure of the Python basic concepts like Lists, Tuples, Dictionary, String operations, Sets, Object Oriented Programming is the main goal of this lab work. So we are performing the below tasks by using above concepts.
 
-•	Create a dictionary with (key , value) pairs as names and subject with list of tuples as input data.
-•	Finding the longest substring without repeating characters for a given input string by user.
-•	Create an Airline Booking Reservation System by using Object Oriented Programming – Classes, Inheritance Concepts.
-•	Creating a Multiple Regression on the chosen data set and also evaluating its accuracy using RSME and R2.
-•	Performing the exploratory data analysis on the chosen data set.
-•	Applying the classification algorithms - Naive Bayes, SVM and KNN on the chosen dataset.
-•	Applying the K- Means on the chosen data set and also visualizing the clusters by using sea born.
-•	Evaluating the silhouette score for the same data set.
+* Create a dictionary with (key , value) pairs as names and subject with list of tuples as input data.
 
-Task 1: Creating a dictionary with Key,Value pairs as names and subject with List of tuples.
-Approach:
-•	First consider the list of tuples as input data .
-•	Then initialize an empty dictionary.
-•	After do a for loop through each item for the list.
-•	Now check if the given key value has already present in the dictionary. 
-•	So, if it exists then append the current value to that key.
-•	Otherwise, if that key does not exist in the dictionary then add the new key value pair to the dictionary.
-•	Similarly do loop through each key,value pair in the dictionary and finally print the output in dictionaries.
-Workflow
+* Finding the longest substring without repeating characters for a given input string by user.
+
+* Create an Airline Booking Reservation System by using Object Oriented Programming – Classes, Inheritance Concepts.
+
+* Creating a Multiple Regression on the chosen data set and also evaluating its accuracy using RSME and R2.
+
+* Performing the exploratory data analysis on the chosen data set.
+
+* Applying the classification algorithms - Naive Bayes, SVM and KNN on the chosen dataset.
+
+* Applying the K- Means on the chosen data set and also visualizing the clusters by using sea born.
+
+* Evaluating the silhouette score for the same data set.
+
+
+### Task 1: Creating a dictionary with Key,Value pairs as names and subject with List of tuples.
+
+### Approach:
+
+* First consider the list of tuples as input data .
+
+* Then initialize an empty dictionary.
+
+* After do a for loop through each item for the list.
+
+* Now check if the given key value has already present in the dictionary. 
+
+* So, if it exists then append the current value to that key.
+
+* Otherwise, if that key does not exist in the dictionary then add the new key value pair to the dictionary.
+
+* Similarly do loop through each key,value pair in the dictionary and finally print the output in dictionaries.
+
+### Workflow
  
-Output
+### Output
  
 Task 2: Finding the longest sub string without repeating the characters for the given string.
 Approach
@@ -186,13 +203,16 @@ Output
 The best K value is 2
  
 
-Silhouette Score:
+### Silhouette Score:
  
 
-Conclusion:
+**Conclusion:**
+
 From the above tasks, we have keen understanding on manipulation of lists, tuples, dictionaries, sets and OOPs concepts how do they applied in real time applications. By machine learning concepts, we are able to visualize the datasets like googleplaystore user reviews and heart and classify the which model fits to the dataset. 
 
-References:
-•	https://www.geeksforgeeks.org/python-programming-language/
-•	https://www.tutorialspoint.com/python/python_dictionary.htm
+**References:**
+
+https://www.geeksforgeeks.org/python-programming-language/
+
+https://www.tutorialspoint.com/python/python_dictionary.htm
 
