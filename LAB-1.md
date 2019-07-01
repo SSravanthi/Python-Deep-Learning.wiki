@@ -273,6 +273,8 @@ The Elbow Method:
 
 From the above tasks, we have keen understanding on manipulation of lists, tuples, dictionaries, sets and OOPs concepts how do they applied in real time applications. By machine learning concepts, we are able to visualize the datasets like googleplaystore user reviews and heart and classify the which model fits to the dataset. 
 
+**Link for Video:** https://youtu.be/0iZmC9Bq42Y
+
 **References:**
 
 https://www.geeksforgeeks.org/python-programming-language/
