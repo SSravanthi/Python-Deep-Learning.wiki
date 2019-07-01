@@ -156,15 +156,15 @@ Displaying the Boarding pass using “get_boarding_pass_details” in Ticket Cla
 ### Workflow of EDA:
  
 
-![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task4-EDA.PNG)
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%204%20data%20eploratory.PNG)
 
 ### Regression:
 
-
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%204%20Regression.PNG)
  
 ### Output of EDA:
 
- ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%204%20-%20EDA.PNG)
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%204%20-%20Null%20Values.PNG)
 
 ### Output of RSME and R^2:
 
