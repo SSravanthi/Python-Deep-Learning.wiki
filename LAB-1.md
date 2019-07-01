@@ -207,6 +207,7 @@ By the above results we can say that, performance does improves with the EDA.
 
 ### Exploratory Data Analysis:
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task5-EDA.PNG)
 
 ### Naive Bayes
 
