@@ -55,8 +55,13 @@ To create exposure of the Python basic concepts like Lists, Tuples, Dictionary, 
 
 ### Workflow
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%201%20code.PNG)
+
 ### Output
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%201%20Output%20-List_Tuple%20to%20dictionary.PNG)
  
+
 ### Task 2: Finding the longest sub string without repeating the characters for the given string.
 
 ### Approach
@@ -77,10 +82,12 @@ To create exposure of the Python basic concepts like Lists, Tuples, Dictionary, 
 * Finally print the length of the longest substring and the length value.
 
 ### Workflow
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%202%20code.PNG)
  
 ### Output
  
-
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%202%20Output-Longest%20_Substring.PNG)
 
 
 
@@ -93,64 +100,81 @@ For an airline booking reservation system, we have created Five Classes “Fligh
 ### Workflow
 
 **Flight Class:** To display the Flight details.
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Flightclass.PNG)
  
 **Person Class:** Inherited from the Flight class.
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Personclass.PNG)
 
 **Employee Class:** Inherited from Person Class in the Employee class as we are displaying the travel details of the Employee using “get_tavel_details_employee” method.
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Employeeclass.PNG)
+
  
 **Passenger Class:** Inherited from Person (Inherited from Flight class - Multiple Inheritance). In the Passenger class we displayed the details of the passenger using method “get_travel_details_passenger”.
 Using method “get_travelling_details” we displayed the passengers in a particular Flight. To do this we have used the dictionary to store the details of the flight and passenger names. We considered Flight_ID as key and Passenger names as values.
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Passengerclass.PNG)
 
 
 **Ticket Class:** It is inherited from passenger class. Here we are displaying the ticket details of the passenger using “get_boarding_pass” method.
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Ticketpassenger.PNG)
+
 Next, we have created instances for the Flight, Passenger, Ticket, Employee then called the required methods to display the results which are shown in the final output.
  
-Output
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/airlines.py.PNG)
+
+### Output
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%203-%20Airlines%20reservation.PNG)
 
 Displaying the Flight details using method “get_flight_details” method in Flight Class.
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%203%20Output%20part%20-1.PNG)
  
 Displaying the Passenger details using “get_passenger_details” method in Passenger Class Here we have considered the Passenger “passport_number” as a private data member
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%203%20Output%20part%20-2.PNG)
  
 Displaying list of passengers on a Flight using “get_travelling_passangers” method
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%203%20Output%20part%20-3.PNG)
+
 Displaying the Employee details using “get_details_details” method in Employee Class Here we considered Employee SNN as a private data member
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%203%20Output%20part%20-4.PNG)
  
 Displaying the Boarding pass using “get_boarding_pass_details” in Ticket Class
  
-
-
-
-
-
-
-
-
-
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%203%20Output%20part%20-5.PNG)
 
 
 ### Task 4: Creating a Multiple Regression on the “Heart.csv” dataset and evaluating the model using RMSE and R2.
 
 ### Workflow of EDA:
  
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task4-EDA.PNG)
+
 ### Regression:
+
 
  
 ### Output of EDA:
- 
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%204%20-%20EDA.PNG)
 
 ### Output of RSME and R^2:
-  
 
-
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%204%20-%20RMSE%20%20and%20R%5E2.PNG)
 
 ### Regression model plot:
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%204%20-%20Regression%20Model.PNG)
+
 By the above results we can say that, performance does improves with the EDA.
-
-
 
 
 ### Task 5: A. Performing an exploratory data analysis on the chosen data set.
@@ -185,31 +209,29 @@ By the above results we can say that, performance does improves with the EDA.
  
 
 ### Naive Bayes
- 
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%205-%20Naive%20code.PNG)
 
 ### SVM
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%205%20SVM%20code.PNG)
+
 ### KNN
 
- 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%205%20KNN%20code.PNG) 
 
 ### Output Naive Bayes:
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%205%20-%20Naive%20Bayes%20Output.PNG)
  
 ### SVM
 
-
-
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%205%20-%20SVM%20output.PNG)
 
 ### KNN
- 
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%205%20-%20KNN%20output.PNG) 
+
 From the above three classifiers, we get the accuracy Score for Naive Bayes is 0.55 and for SVM is 0.67 and for KNN is 0.73. So by comparing the results we conclude that KNN has better results than SVM and SVM classifiers gives the better result than Naïve Bayes.
-
-
-
-
-
-
-
 
 
 ### Task 6: A. Performing the K-Means and visualizing the clusters using sea born.
@@ -228,18 +250,23 @@ From the above three classifiers, we get the accuracy Score for Naive Bayes is 0
 
 ### Workflow
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%206%20EDA.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%206%20-%20Kmeans.PNG)
  
 ### Output
+
+The Elbow Method:
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%206%20-%20Elbow.PNG)
 
-
-
-
-### The best K value is 2
+### The best K value is 2 for clustering:
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%206%20-%20Fig%202.PNG)
 
-### Silhouette Score:
+### Silhouette Score of each cluster:
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB1/Documentation/Task%206-%20Silhouette%20Score.PNG)
 
 **Conclusion:**
 
