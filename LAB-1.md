@@ -4,9 +4,10 @@
 # **Team Members**
 ***
 
-* Naveena - 21
+* Naveena Madepally - 21
 * Sravanthi Somalaraju- 36
 * Thoshitha Movva – 26
+
 ***
 
 # **Introduction**
@@ -201,7 +202,7 @@ By the above results we can say that, performance does improves with the EDA.
 
 ### KNN
  
-From the above three classifiers, we get the accuracy Score for Naive Bayes is 0.55 and for KNN and SVM is 0.67. So by comparing the results we conclude that KNN and SVM classifiers gives the better result.
+From the above three classifiers, we get the accuracy Score for Naive Bayes is 0.55 and for SVM is 0.67 and for KNN is 0.73. So by comparing the results we conclude that KNN has better results than SVM and SVM classifiers gives the better result than Naïve Bayes.
 
 
 
