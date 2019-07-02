@@ -17,7 +17,10 @@ Download keras library and tensorflow library
 Task 1:
 
 For the given diabetes dataset, using sequential model from keras we are trying to find the accuracy by adding more dense values.
+
 ### Output:
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/DL%20ICP1/Documentation/diabetes%20output.PNG)
 
 ### Task 2:
 
@@ -25,6 +28,7 @@ By taking the breast cancer dataset, we are finding the accuracy for patients wi
 
 ### Output:
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/DL%20ICP1/Documentation/breastcancer%20output.PNG)
 
 ### References:
 
