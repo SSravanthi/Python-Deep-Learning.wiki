@@ -105,6 +105,9 @@ newsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=ca
 
 **OUTPUT:**
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-ICP3/Documentation/Task1%20output.PNG)
+
+
 ### Task 2:
 
 **CODE:**
@@ -179,11 +182,107 @@ newsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=ca
 
 **OUTPUT:**
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-ICP3/Documentation/Task%202%20Output.PNG)
+
+
 ### Task 3:
 
 **CODE:**
 
+`from keras import Sequential`
+
+`from keras.datasets import mnist`
+
+`import numpy as np`
+
+`import matplotlib.pyplot as plt`
+
+`from keras.layers import Dense`
+
+`from keras.utils import to_categorical`
+
+`from keras.models import load_model`
+
+`from sklearn.datasets import fetch_20newsgroups`
+
+`newsgroups_train =fetch_20newsgroups(subset='train', shuffle=True)`
+
+`#process the data`
+
+`#1. convert each image of shape 28*28 to 784 dimensional which will be fed to the network as a single feature`
+
+`dimData = np.prod(train_images.shape[1:])`
+
+`train_data = train_images.reshape(train_images.shape[0],dimData)`
+
+`test_data = test_images.reshape(test_images.shape[0],dimData)`
+
+`#convert data to float and scale values between 0 and 1`
+
+`train_data = train_data.astype('float')`
+
+`test_data = test_data.astype('float')`
+
+`#scale data`
+
+`train_data /=255.0`
+
+`test_data /=255.0`
+
+`#change the labels frominteger to one-hot encoding`
+
+`train_labels_one_hot = to_categorical(train_labels)`
+
+`test_labels_one_hot = to_categorical(test_labels)`
+
+`#creating network`
+
+`model = Sequential()`
+
+`model.add(Dense(512, activation='relu', input_shape=(dimData,)))`
+
+`model.add(Dense(512, activation='relu'))`
+
+`model.add(Dense(10, activation='softmax'))`
+
+`model.compile(optimizer='rmsprop', loss='categorical_crossentropy', metrics=['accuracy'])`
+
+`history = model.fit(train_data, train_labels_one_hot, batch_size=256, epochs=5, verbose=1,`
+                `validation_data=(test_data, test_labels_one_hot))`
+
+`[test_loss, test_acc] = model.evaluate(test_data, test_labels_one_hot)`
+
+`print("Evaluation result on Test Data : Loss = {}, accuracy = {}".format(test_loss, test_acc))`
+
+`# summarize history for accuracy`
+
+`N = 5`
+
+`#plt.style.use("ggplot")`
+
+`plt.figure()`
+
+`plt.plot(np.arange(0, N), history.history["loss"], label="train_loss")`
+
+`plt.plot(np.arange(0, N), history.history["val_loss"], label="val_loss")`
+
+`plt.plot(np.arange(0, N), history.history["acc"], label="train_acc")`
+
+`plt.plot(np.arange(0, N), history.history["val_acc"], label="val_acc")`
+
+`plt.title("Training Loss and Accuracy on Dataset")`
+
+`plt.xlabel("Epoch #")`
+
+`plt.ylabel("Loss/Accuracy")`
+
+`plt.legend(loc="lower left")`
+
+`plt.savefig("plot.png")`
+
 **OUTPUT:**
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-ICP3/Documentation/Task%203%20Output.PNG)
 
 ### Task 4:
 
@@ -191,11 +290,7 @@ newsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=ca
 
 **OUTPUT:**
 
-### Task 5:
-
-**CODE:**
-
-**OUTPUT:**
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-ICP3/Documentation/Bonus%201%20Output.PNG)
 
 ### Task 6:
 
