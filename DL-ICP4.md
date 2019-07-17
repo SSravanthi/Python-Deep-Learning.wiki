@@ -1,5 +1,23 @@
 **Module 2: DL ICP4**
 
+**Overview:**
+
+To discuss types of CNNs and Recurrent Neural Network.
+
+Image Classification using cifar10 dataset
+
+**Problem Statement:**
+
+
+
+**Features:**
+
+* Install Python
+
+* Install Keras library
+
+* Install Tensorflow
+
 **Task 1:**
 Added More convoluntional layers and dropouts and dense layers
 
