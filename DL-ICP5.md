@@ -229,7 +229,7 @@ print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))
 
 _Output:_
 
-![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-ICP5/Documentation/Task%202%20output.PNG)
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-ICP5/Documentation/Task%202%20Output.PNG)
 
 
 **Bonus: TensorFlow graph visualize Loss and accuracy**
