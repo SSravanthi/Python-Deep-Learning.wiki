@@ -36,105 +36,165 @@ Install Keras and TensorFlow libraries
 
 **CODE and OUTPUT SNIPPETS**
 
-Source Code:
+**Source Code:**
 
-import numpy as np # linear algebra
-import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
+`import numpy as np # linear algebra`
 
-from sklearn.feature_extraction.text import CountVectorizer
-from keras.preprocessing.text import Tokenizer
-from keras.preprocessing.sequence import pad_sequences
-from keras.models import Sequential
-from keras.layers import Dense, Embedding, LSTM, SpatialDropout1D
-from sklearn.model_selection import train_test_split
-from keras.utils.np_utils import to_categorical
-from keras.models import load_model
-import re
+`import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)`
 
-from sklearn.preprocessing import LabelEncoder
+`from sklearn.feature_extraction.text import CountVectorizer`
 
-data = pd.read_csv('Sentiment.csv')
-# Keeping only the neccessary columns
-data = data[['text','sentiment']]
-data = data[data.sentiment != 'Neutral']
+`from keras.preprocessing.text import Tokenizer`
 
-data = data[data.sentiment != "Neutral"]
-data['text'] = data['text'].apply(lambda x: x.lower())
-data['text'] = data['text'].apply((lambda x: re.sub('[^a-zA-z0-9\s]', '', x)))
+`from keras.preprocessing.sequence import pad_sequences`
 
-print(data[data['sentiment'] == 'Positive'].size)
-print(data[data['sentiment'] == 'Negative'].size)
+`from keras.models import Sequential`
 
-for idx, row in data.iterrows():
-    row[0] = row[0].replace('rt', ' ')
+`from keras.layers import Dense, Embedding, LSTM, SpatialDropout1D`
 
-max_fatures = 2000
-tokenizer = Tokenizer(num_words=max_fatures, split=' ')
-tokenizer.fit_on_texts(data['text'].values)
-X = tokenizer.texts_to_sequences(data['text'].values)
-print(X)
-X = pad_sequences(X)
-print(X)
-embed_dim = 128
-lstm_out = 196
-def createmodel():
-    model = Sequential()
-    model.add(Embedding(max_fatures, embed_dim,input_length = X.shape[1]))
-    model.add(SpatialDropout1D(0.4))
-    model.add(LSTM(lstm_out, dropout=0.2, recurrent_dropout=0.2))
-    model.add(Dense(2,activation='softmax'))
-    model.compile(loss = 'categorical_crossentropy', optimizer='adam',metrics = ['accuracy'])
-    return model
-# print(model.summary())
+`from sklearn.model_selection import train_test_split`
 
-labelencoder = LabelEncoder()
-integer_encoded = labelencoder.fit_transform(data['sentiment'])
-y = to_categorical(integer_encoded)
-X_train, X_test, Y_train, Y_test = train_test_split(X,y, test_size = 0.33, random_state = 42)
-print(X_train.shape,Y_train.shape)
-print(X_test.shape,Y_test.shape)
+`from keras.utils.np_utils import to_categorical`
 
-batch_size = 32
-model = createmodel()
-model.fit(X_train, Y_train, epochs = 5, batch_size=batch_size, verbose = 2)
-model.save('sentiment_model.h5')
-score,acc = model.evaluate(X_test,Y_test,verbose=2,batch_size=batch_size)
-print(score)
-print(acc)
+`from keras.models import load_model`
 
-#loading model
-model = load_model('sentiment_model.h5')
+`import re`
 
+`from sklearn.preprocessing import LabelEncoder`
 
-Output:
+`data = pd.read_csv('Sentiment.csv')`
+
+`#Keeping only the neccessary columns`
+
+`data = data[['text','sentiment']]`
+
+`data = data[data.sentiment != 'Neutral']`
+
+`data = data[data.sentiment != "Neutral"]`
+
+`data['text'] = data['text'].apply(lambda x: x.lower())`
+
+`data['text'] = data['text'].apply((lambda x: re.sub('[^a-zA-z0-9\s]', '', x)))`
+
+`print(data[data['sentiment'] == 'Positive'].size)`
+
+`print(data[data['sentiment'] == 'Negative'].size)`
+
+`for idx, row in data.iterrows():`
+   
+ `row[0] = row[0].replace('rt', ' ')`
+
+`max_fatures = 2000`
+
+`tokenizer = Tokenizer(num_words=max_fatures, split=' ')`
+
+`tokenizer.fit_on_texts(data['text'].values)`
+
+`X = tokenizer.texts_to_sequences(data['text'].values)`
+
+`print(X)`
+
+`X = pad_sequences(X)`
+
+`print(X)`
+
+`embed_dim = 128`
+
+`lstm_out = 196`
+
+`def createmodel():`
+    
+    `model = Sequential()`
+    
+    `model.add(Embedding(max_fatures, embed_dim,input_length = X.shape[1]))`
+    
+    `model.add(SpatialDropout1D(0.4))`
+    
+    `model.add(LSTM(lstm_out, dropout=0.2, recurrent_dropout=0.2))`
+    
+    `model.add(Dense(2,activation='softmax'))`
+   
+    `model.compile(loss = 'categorical_crossentropy', optimizer='adam',metrics = ['accuracy'])`
+   
+    `return model`
+
+`# print(model.summary())`
+
+`labelencoder = LabelEncoder()`
+
+`integer_encoded = labelencoder.fit_transform(data['sentiment'])`
+
+`y = to_categorical(integer_encoded)`
+
+`X_train, X_test, Y_train, Y_test = train_test_split(X,y, test_size = 0.33, random_state = 42)`
+
+`print(X_train.shape,Y_train.shape)`
+
+`print(X_test.shape,Y_test.shape)`
+
+`batch_size = 32`
+
+`model = createmodel()`
+
+`model.fit(X_train, Y_train, epochs = 5, batch_size=batch_size, verbose = 2)`
+
+`model.save('sentiment_model.h5')`
+
+`score,acc = model.evaluate(X_test,Y_test,verbose=2,batch_size=batch_size)`
+
+`print(score)`
+
+`print(acc)`
+
+`#loading model`
+
+`model = load_model('sentiment_model.h5')`
+
+**Output:**
 
 ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-ICP5/Documentation/sentiment_Source%20code_%20Output.PNG)
 
 **Task 1:**
 
+Save the data model and load the model, predict the sentiment type of the text (positive, negative or neutral)
+
 _Code:_
 
+`from keras.models import load_model`
 
-from keras.models import load_model
-from keras_preprocessing.sequence import pad_sequences
-from keras_preprocessing.text import Tokenizer
-import numpy as np
+`from keras_preprocessing.sequence import pad_sequences`
 
-model = load_model('sentiment_model.h5')
-test_data = ["A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump"]
-max_features = 200
-tokenizer = Tokenizer(num_words=max_features, split=' ')
-tokenizer.fit_on_texts(test_data)
-X = tokenizer.texts_to_sequences(test_data)
-max_len = 28
-X = pad_sequences(X, maxlen=max_len)
-class_names = ['positive', 'negative']
-preds = model.predict(X)
-print(preds)
-classes = model.predict_classes(X)
-print(classes)
-print(class_names[classes[0]])
+`from keras_preprocessing.text import Tokenizer`
 
+`import numpy as np`
+
+`model = load_model('sentiment_model.h5')`
+
+`test_data = ["A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump"]`
+
+`max_features = 200`
+
+`tokenizer = Tokenizer(num_words=max_features, split=' ')`
+
+`tokenizer.fit_on_texts(test_data)`
+
+`X = tokenizer.texts_to_sequences(test_data)`
+
+`max_len = 28`
+
+`X = pad_sequences(X, maxlen=max_len)`
+
+`class_names = ['positive', 'negative']`
+
+`preds = model.predict(X)`
+
+`print(preds)`
+
+`classes = model.predict_classes(X)`
+
+`print(classes)`
+
+`print(class_names[classes[0]])`
 
 
 _Output:_
@@ -145,86 +205,134 @@ _Output:_
 
 _Code:_
 
+Grid Search is a hyperparameter optimizing technique. It tunes the data.
+consider the batch sizes and epochs, Show the best of grid params.
 
-!pip install tensorboardcolab
-import numpy as np # linear algebra
-import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
-from keras.wrappers.scikit_learn import KerasClassifier
+`!pip install tensorboardcolab`
 
-from sklearn.feature_extraction.text import CountVectorizer
-from keras.preprocessing.text import Tokenizer
-from keras.preprocessing.sequence import pad_sequences
-from keras.models import Sequential
-from keras.layers import Dense, Embedding, LSTM, SpatialDropout1D
-from sklearn.model_selection import train_test_split, GridSearchCV
-from keras.utils.np_utils import to_categorical
-from keras import backend as K
-import re
+`import numpy as np # linear algebra`
 
-from tensorboardcolab import *
+`import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)`
 
-tbc = TensorBoardColab()
+`from keras.wrappers.scikit_learn import KerasClassifier`
 
-from sklearn.preprocessing import LabelEncoder
+`from sklearn.feature_extraction.text import CountVectorizer`
 
-data = pd.read_csv('Sentiment.csv')
-# Keeping only the neccessary columns
-data = data[['text','sentiment']]
-data = data[data.sentiment != 'Neutral']
+`from keras.preprocessing.text import Tokenizer`
 
-data = data[data.sentiment != "Neutral"]
-data['text'] = data['text'].apply(lambda x: x.lower())
-data['text'] = data['text'].apply((lambda x: re.sub('[^a-zA-z0-9\s]', '', x)))
+`from keras.preprocessing.sequence import pad_sequences`
 
-print(data[data['sentiment'] == 'Positive'].size)
-print(data[data['sentiment'] == 'Negative'].size)
+`from keras.models import Sequential`
 
-for idx, row in data.iterrows():
-    row[0] = row[0].replace('rt', ' ')
+`from keras.layers import Dense, Embedding, LSTM, SpatialDropout1D`
 
-max_fatures = 2000
-tokenizer = Tokenizer(num_words=max_fatures, split=' ')
-tokenizer.fit_on_texts(data['text'].values)
-X = tokenizer.texts_to_sequences(data['text'].values)
-print(X)
-X = pad_sequences(X)
-print(X)
-embed_dim = 128
-lstm_out = 196
+`from sklearn.model_selection import train_test_split, GridSearchCV`
 
-def createmodel():
-    model = Sequential()
-    model.add(Embedding(max_fatures, embed_dim,input_length = X.shape[1]))
-    model.add(SpatialDropout1D(0.4))
-    model.add(LSTM(lstm_out, dropout=0.2, recurrent_dropout=0.2))
-    model.add(Dense(2,activation='softmax'))
-    model.compile(loss = 'categorical_crossentropy', optimizer='adam',metrics = ['accuracy'])
-    return model
-# print(model.summary())
+`from keras.utils.np_utils import to_categorical`
 
-labelencoder = LabelEncoder()
-integer_encoded = labelencoder.fit_transform(data['sentiment'])
-#print(data['sentiment'])
-y = to_categorical(integer_encoded)
-#print(y)
-X_train, X_test, Y_train, Y_test = train_test_split(X,y, test_size = 0.33, random_state = 42)
-print(X_train.shape,Y_train.shape)
-print(X_test.shape,Y_test.shape)
+`from keras import backend as K`
 
-#model = createmodel()
+`import re`
 
-model = KerasClassifier(build_fn=createmodel,verbose=0)
-model.fit(X_train,Y_train,epochs=5,validation_data=(X_test, Y_test),callbacks=[TensorBoardColabCallback(tbc)])
+`from tensorboardcolab import *`
 
-batch_size= [10, 20]
-epochs = [1, 2]
-param_grid= {'batch_size':batch_size, 'epochs':epochs}
+`tbc = TensorBoardColab()`
 
-grid = GridSearchCV(estimator=model, param_grid=param_grid, n_jobs=1)
+`from sklearn.preprocessing import LabelEncoder`
 
-grid_result= grid.fit(X_train, Y_train)
-# summarize results
-print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))
+`data = pd.read_csv('Sentiment.csv')`
+
+`# Keeping only the neccessary columns`
+
+`data = data[['text','sentiment']]`
+
+`data = data[data.sentiment != 'Neutral']`
+
+`data = data[data.sentiment != "Neutral"]`
+
+`data['text'] = data['text'].apply(lambda x: x.lower())`
+
+`data['text'] = data['text'].apply((lambda x: re.sub('[^a-zA-z0-9\s]', '', x)))`
+
+`print(data[data['sentiment'] == 'Positive'].size)`
+
+`print(data[data['sentiment'] == 'Negative'].size)`
+
+`for idx, row in data.iterrows():`
+
+    `row[0] = row[0].replace('rt', ' ')`
+
+`max_fatures = 2000`
+
+`tokenizer = Tokenizer(num_words=max_fatures, split=' ')`
+
+`tokenizer.fit_on_texts(data['text'].values)`
+
+`X = tokenizer.texts_to_sequences(data['text'].values)`
+
+`print(X)`
+
+`X = pad_sequences(X)`
+
+`print(X)`
+
+`embed_dim = 128`
+
+`lstm_out = 196`
+
+`def createmodel():`
+
+    `model = Sequential()`
+
+    `model.add(Embedding(max_fatures, embed_dim,input_length = X.shape[1]))`
+
+    `model.add(SpatialDropout1D(0.4))`
+
+    `model.add(LSTM(lstm_out, dropout=0.2, recurrent_dropout=0.2))`
+
+    `model.add(Dense(2,activation='softmax'))`
+
+    `model.compile(loss = 'categorical_crossentropy', optimizer='adam',metrics = ['accuracy'])`
+
+    `return model`
+
+`#print(model.summary())`
+
+`labelencoder = LabelEncoder()`
+
+`integer_encoded = labelencoder.fit_transform(data['sentiment'])`
+
+`#print(data['sentiment'])`
+
+`y = to_categorical(integer_encoded)`
+
+`#print(y)`
+
+`X_train, X_test, Y_train, Y_test = train_test_split(X,y, test_size = 0.33, random_state = 42)`
+
+`print(X_train.shape,Y_train.shape)`
+
+`print(X_test.shape,Y_test.shape)`
+
+`#model = createmodel()`
+
+`model = KerasClassifier(build_fn=createmodel,verbose=0)`
+
+`model.fit(X_train,Y_train,epochs=5,validation_data=(X_test, Y_test),callbacks=[TensorBoardColabCallback(tbc)])`
+
+`batch_size= [10, 20]`
+
+`epochs = [1, 2]`
+
+`param_grid= {'batch_size':batch_size, 'epochs':epochs}`
+
+`grid = GridSearchCV(estimator=model, param_grid=param_grid, n_jobs=1)`
+
+`grid_result= grid.fit(X_train, Y_train)`
+
+`#summarize results`
+
+`print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))`
 
 
 _Output:_
@@ -246,75 +354,122 @@ _Output:_
 
 _Code:_
 
+Text classification uisng spam dataset
 
-!pip install tensorboardcolab
-import numpy as np # linear algebra
-import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
+`!pip install tensorboardcolab`
 
-from sklearn.feature_extraction.text import CountVectorizer
-from keras.preprocessing.text import Tokenizer
-from keras.preprocessing.sequence import pad_sequences
-from keras.models import Sequential
-from keras.layers import Dense, Embedding, LSTM, SpatialDropout1D
-from sklearn.model_selection import train_test_split
-from keras.utils.np_utils import to_categorical
-import re
+`import numpy as np # linear algebra`
 
-from tensorboardcolab import *
+`import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)`
 
-tbc = TensorBoardColab()
+`from sklearn.feature_extraction.text import CountVectorizer`
 
-data = pd.read_csv('spam.csv',encoding='latin-1')
-# Keeping only the neccessary columns
-data = data[['v2','v1']]
-#data = data[data.sentiment != 'Neutral']
+`from keras.preprocessing.text import Tokenizer`
 
-#data = data[data.sentiment != "Neutral"]
-data['v2'] = data['v2'].apply(lambda x: x.lower())
-data['v2'] = data['v2'].apply((lambda x: re.sub('[^a-zA-z0-9\s]', '', x)))
+`from keras.preprocessing.sequence import pad_sequences`
 
-#print(data[data['sentiment'] == 'Positive'].size)
-#print(data[data['sentiment'] == 'Negative'].size)
+`from keras.models import Sequential`
 
-for idx, row in data.iterrows():
-    row[0] = row[0].replace('rt', ' ')
+`from keras.layers import Dense, Embedding, LSTM, SpatialDropout1D`
 
-max_fatures = 2000
-tokenizer = Tokenizer(num_words=max_fatures, split=' ')
-tokenizer.fit_on_texts(data['v2'].values)
-X = tokenizer.texts_to_sequences(data['v2'].values)
-print(X)
-X = pad_sequences(X)
-print(X)
-embed_dim = 128
+`from sklearn.model_selection import train_test_split`
 
-from sklearn.preprocessing import LabelEncoder
-lstm_out = 196
-def createmodel():
-    model = Sequential()
-    model.add(Embedding(max_fatures, embed_dim,input_length = X.shape[1]))
-    model.add(SpatialDropout1D(0.4))
-    model.add(LSTM(lstm_out, dropout=0.2, recurrent_dropout=0.2))
-    model.add(Dense(2,activation='softmax'))
-    model.compile(loss = 'categorical_crossentropy', optimizer='adam',metrics = ['accuracy'])
-    return model
-# print(model.summary())
+`from keras.utils.np_utils import to_categorical`
 
-labelencoder = LabelEncoder()
-integer_encoded = labelencoder.fit_transform(data['v1'])
-y = to_categorical(integer_encoded)
-X_train, X_test, Y_train, Y_test = train_test_split(X,y, test_size = 0.33, random_state = 42)
-print(X_train.shape,Y_train.shape)
-print(X_test.shape,Y_test.shape)
+`import re`
 
-batch_size = 32
-model = createmodel()
-model.fit(X_train, Y_train, epochs = 5, batch_size=batch_size, verbose = 2,callbacks=[TensorBoardColabCallback(tbc)])
-score,acc = model.evaluate(X_test,Y_test,verbose=2,batch_size=batch_size)
-from keras.models import load_model
-model.save('spam_model.h5')
-print(score)
-print(acc)
+`from tensorboardcolab import *`
+
+`tbc = TensorBoardColab()`
+
+`data = pd.read_csv('spam.csv',encoding='latin-1')`
+
+`# Keeping only the neccessary columns`
+
+`data = data[['v2','v1']]`
+
+`#data = data[data.sentiment != 'Neutral']`
+
+`#data = data[data.sentiment != "Neutral"]`
+
+`data['v2'] = data['v2'].apply(lambda x: x.lower())`
+
+`data['v2'] = data['v2'].apply((lambda x: re.sub('[^a-zA-z0-9\s]', '', x)))`
+
+`#print(data[data['sentiment'] == 'Positive'].size)`
+
+`#print(data[data['sentiment'] == 'Negative'].size)`
+
+`for idx, row in data.iterrows():`
+
+    `row[0] = row[0].replace('rt', ' ')`
+
+`max_fatures = 2000`
+
+`tokenizer = Tokenizer(num_words=max_fatures, split=' ')`
+
+`tokenizer.fit_on_texts(data['v2'].values)`
+
+`X = tokenizer.texts_to_sequences(data['v2'].values)`
+
+`print(X)`
+
+`X = pad_sequences(X)`
+
+`print(X)`
+
+`embed_dim = 128`
+
+`from sklearn.preprocessing import LabelEncoder`
+
+`lstm_out = 196`
+
+`def createmodel():`
+
+    `model = Sequential()`
+
+    `model.add(Embedding(max_fatures, embed_dim,input_length = X.shape[1]))`
+
+    `model.add(SpatialDropout1D(0.4))`
+
+    `model.add(LSTM(lstm_out, dropout=0.2, recurrent_dropout=0.2))`
+
+    `model.add(Dense(2,activation='softmax'))`
+
+    `model.compile(loss = 'categorical_crossentropy', optimizer='adam',metrics = ['accuracy'])`
+
+    `return model`
+
+`# print(model.summary())`
+
+
+`labelencoder = LabelEncoder()`
+
+`integer_encoded = labelencoder.fit_transform(data['v1'])`
+
+`y = to_categorical(integer_encoded)`
+
+`X_train, X_test, Y_train, Y_test = train_test_split(X,y, test_size = 0.33, random_state = 42)`
+
+`print(X_train.shape,Y_train.shape)`
+
+`print(X_test.shape,Y_test.shape)`
+
+`batch_size = 32`
+
+`model = createmodel()`
+
+`model.fit(X_train, Y_train, epochs = 5, batch_size=batch_size, verbose = 2,callbacks=[TensorBoardColabCallback(tbc)])`
+
+`score,acc = model.evaluate(X_test,Y_test,verbose=2,batch_size=batch_size)`
+
+`from keras.models import load_model`
+
+`model.save('spam_model.h5')`
+
+`print(score)`
+
+`print(acc)`
 
 
 _Output:_
