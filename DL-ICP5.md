@@ -39,6 +39,37 @@ Install Keras and TensorFlow libraries
 
 **Task 1:**
 
+_Code:_
+
+_Output:_
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-ICP5/Documentation/Task%201%20Output.PNG)
+
+**Task 2:**
+
+_Code:_
+
+_Output:_
+
+
+
+**Bonus: TensorFlow graph visualize Loss and accuracy**
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-ICP5/Documentation/Task%202%20loss%20output.PNG)
+
+_Output:_
+
+**Task 3:**
+
+_Code:_
+
+_Output:_
+
+**Bonus: TensorFlow graph visualize Loss and accuracy**
+
+_Output:_
+
+
 **Reference:**
 
 •https://medium.com/the-theory-of-everything/understanding-activation-functions-in-neural-networks-9491262884e0
