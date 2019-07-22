@@ -77,47 +77,18 @@ Here we are using a hidden layer of 16 neurons and finally using the sigmoid act
 ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/op_accuracy.PNG)
  
 
- 
-
-
- 
-
 1.b. A. Learning Rate: We have changed the learning rate for the optimizers and checked the loss and found that the minimum learning rate gives more accuracy for the model. We have tried with the learning rate values of 0.0001 and 0.01 and got less loss at value of 0.0001.
 
-![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/task%201_c%206.PNG)
- 
-**Output:**
-
-
- 
- 
-
- 
-
- 
- 
- 
- 
-
-
- 
+https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/Task%202_c%208.PNG
  
 C.Optimizer: We have used different optimizers like Adam, SGD, Adagrad and RMSprop in our code and found that the optimizer Adam gave more accurate model when compared to others. Because Adam combines the two SGD extensions Adagrad and RMSprop and thereby yields better accuracy.
 
- ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/task%201_c%206.PNG)
+https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/Task%202_c%208.PNG
  
-
-**Output:**
  
 D.Activation Function: We have used two types of activation functions which are ‘relu’ and ‘sigmoid’ and observed the performance of the model. We found that relu yields better performance of the model when compared to sigmoid by observing the loss.
 
 ![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/Task%201_c%207.PNG) 
-
-**Output**
- 
- 
-
-
 
 
 # **Task 2: Implementing a Logistic Regression on the chosen dataset i.e., “heart.csv”**
@@ -135,40 +106,46 @@ D.Activation Function: We have used two types of activation functions which are 
 **Workflow**
 
 Imported the keras libraries and loaded the dataset of heart disease
- 
- 
+
 Normalizing the data
  
- 
- 
-
- 
-
 Code to show the tensorboard loss and accuracy graph
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/Task%202_c%201.PNG)
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/Task%202_c%202.PNG)
 
-**Output**
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/Task%202_c%203.PNG)
 
- 
- 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/task%202_c%204.PNG)
 
- 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/Task%202_c%205.PNG)
 
- 
- 
- 
- 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/Task%202_c%206.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/Task%202_c%207.PNG)
+
 C.We have changed three parameters which are Learning rate, Batch size and and optimizers (Adam and SGD) and found that accuracy has increased by changing these parameters.
 Code
- 
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/Task%202_code%20screenshots/Task%202_c%208.PNG)
+
+
 **Output:**
 
- 
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/op_1.PNG)
 
- 
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/op_epochs1.PNG)
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/op_epochs2.PNG)
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/op_epochs3.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/op_maingraph.PNG)
+
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/op_accuracy.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LogisticRegression/op_loss.PNG)
 
 # **Task 3: Implementing the text classification using CNN for the spam dataset**
 
@@ -182,24 +159,42 @@ Code
 **Workflow**
 
 We are defining functions to get the data from the train dataset and test dataset
- 
- 
+  
 * Tokenizing the lines and return the tokenizer
 
 * Defining the maximum length of lines in the trained dataset
 
 * Encodding the text with the arguments passing “tokenizer, lines, length”
  
- 
- 
 We are defining a model with kernel size and adam optimizer
  
- 
- 
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/Task%203_code%20screenshots/Task%203_c%201.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/Task%203_code%20screenshots/Task%203_c%202.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/Task%203_code%20screenshots/Task%203_c%203.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/Task%203_code%20screenshots/Task%203_c%204.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/Task%203_code%20screenshots/Task%203_c%205.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/Task%203_code%20screenshots/Task%203_c%206.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/Task%203_code%20screenshots/Task%203_c%207.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/Task%203_code%20screenshots/task%203_c%208.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/Task%203_code%20screenshots/task%203_c%209.PNG)
  
 
 **Output**
    
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/op_1.PNG)
+
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/op_2.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/op_accuracy.PNG)
+
 
 # **Task 4: Implementing the Text Classification on the same dataset above using LSTM**
 
@@ -207,19 +202,37 @@ We are defining a model with kernel size and adam optimizer
 
 We are using the same dataset and performing the LSTM text classification 
 
-Workflow
+**Workflow**
+
 Importing all keras libraries and tensor board to perform loss and accuracy graph
  
 Read the spam dataset and keeping the only necessary columns. For the data columns we are taking v1 and v2 labels to perform the text classification on the spam dataset
  
 Creating the model to build the LSTM and dropouts which returns the model with optimizer, categorical_crossentropy, accuracy.
- 
- 
+  
 We are taken a batch size 32 and epochs 5 to fit the model 
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/Task%204_code%20screenshots/Task%204_c%201.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/Task%204_code%20screenshots/Task%204_c%202.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/Task%204_code%20screenshots/Task%204_c%203.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/Task%204_code%20screenshots/Task%204_c%204.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/Task%204_code%20screenshots/Task%204_c%205.PNG)
+
 **Output**   
- 
-  
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/op_1.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/op_score.PNG)
+
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/op_maingraph.PNG)
+
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/Op_accuracy.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/op_loss.PNG)
 
 # **Task 5: Compare the results of CNN and LSTM text classification**
 
@@ -228,13 +241,9 @@ Also we have changed the parameters like optimizer from Adam to SGD and learning
 
 **Accuracy for CNN and LSTM:**
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_CNN/op_accuracy.PNG)
 
- 
-
-
-
-
-
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/TextClassification_LSTM/op_score.PNG)
 
 
 # **Task 6: Implementing the image classification on the chosen dataset “cifar100.csv”**
@@ -258,28 +267,37 @@ Also we have changed the parameters like optimizer from Adam to SGD and learning
 * Then we have created the model “ sequential” added the convolutional layers and dropout, maximum pooling layer, flattenlayer, added more dense layer 512,1024 neurons and finally used a softmax activation
  
  
- 
- 
- 
- 
- 
- 
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/Task%206_code%20screenshots/Task%206_c%201.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/Task%206_code%20screenshots/Task%206_c%202.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/Task%206_code%20screenshots/task%206_c%203.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/Task%206_code%20screenshots/task%206_c%204.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/Task%206_code%20screenshots/Task%206_c%205.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/Task%206_code%20screenshots/Task%206_c%206.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/Task%206_code%20screenshots/Task%206_c%207.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/Task%206_code%20screenshots/Task%206_c%208.PNG)
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/Task%206_code%20screenshots/task%206_c%209.PNG)
  
 **Output**
    
- 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/op_1.PNG) 
 
- 
- 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/op_CNN.PNG)
 
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/op_predicted%20images.PNG)
 
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/op_maingraph.PNG)
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/op_accuracy.PNG)
 
-
-
-
-
-
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/ImageClassification/op_loss.PNG)
 
 # **Conclusion:**
 
