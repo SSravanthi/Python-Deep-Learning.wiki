@@ -257,10 +257,11 @@ Also we have changed the parameters like optimizer from Adam to SGD and learning
 
 
 
-**Conclusion:**
+# **Conclusion:**
 
-From the above tasks, we have keen understanding on machine learning concepts, we are able to visualize the datasets like boston housing dataser , heart disease dataset and spam dataset to do text classification with CNN and LSTM models to know which model fits better to the dataset. 
-Contribution:
+From the above tasks, we have keen understanding on machine learning concepts, we are able to visualize the datasets like boston housing dataser , heart disease dataset and spam dataset to do text classification with CNN and LSTM models to know which model fits better to the dataset.
+ 
+# **Contribution:**
 
 **Task 1: Program and Implementation by Naveena – 100%**
 
@@ -282,7 +283,7 @@ Contribution:
 
 **Link for Wiki**: https://github.com/SSravanthi/Python-Deep-Learning/wiki/LAB2
 
-**References:**
+# **References:**
 
 •https://www.geeksforgeeks.org/python-programming-language/
 
