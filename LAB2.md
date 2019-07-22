@@ -46,18 +46,35 @@ To create exposure and to get familiar with the Keras Libraries and Tensor Flow 
 
 For this chosen “boston housing dataset” for which we are trying to predict the value of the house, with all the independent labels, we have imported keras libraries.
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/Task%201_c%201.PNG)
+
 Load the dataset
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/Task%201_c%202.PNG)
+
 We are taking the maximum length in words for padding the dataset. Data is split into training and test data. And then we train the neural network.
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/Task%201_c%203.PNG)
+
 Here we are using a hidden layer of 16 neurons and finally using the sigmoid activation function to process the output.
- 
+
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/Task%201_c%204.PNG) 
 
 1.a. In the question asked to show the graph on tensorboard. For that and also for fitting the model code is as follows.
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/Task%201_c%205.PNG)
+
 **Output:**
  
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/op_epochs.PNG)
 
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/op_optimizer.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/op_maingraph.PNG)
+
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/op_loss.PNG)
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/op_accuracy.PNG)
  
 
  
@@ -66,6 +83,8 @@ Here we are using a hidden layer of 16 neurons and finally using the sigmoid act
  
 
 1.b. A. Learning Rate: We have changed the learning rate for the optimizers and checked the loss and found that the minimum learning rate gives more accuracy for the model. We have tried with the learning rate values of 0.0001 and 0.01 and got less loss at value of 0.0001.
+
+![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/task%201_c%206.PNG)
  
 **Output:**
 
@@ -84,11 +103,16 @@ Here we are using a hidden layer of 16 neurons and finally using the sigmoid act
  
  
 C.Optimizer: We have used different optimizers like Adam, SGD, Adagrad and RMSprop in our code and found that the optimizer Adam gave more accurate model when compared to others. Because Adam combines the two SGD extensions Adagrad and RMSprop and thereby yields better accuracy.
+
+ ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/task%201_c%206.PNG)
  
+
 **Output:**
  
 D.Activation Function: We have used two types of activation functions which are ‘relu’ and ‘sigmoid’ and observed the performance of the model. We found that relu yields better performance of the model when compared to sigmoid by observing the loss.
- 
+
+![]( https://github.com/SSravanthi/Python-Deep-Learning/blob/master/LAB2/Documentation/LinearRegression/Task1_code%20screenshots/Task%201_c%207.PNG) 
+
 **Output**
  
  
