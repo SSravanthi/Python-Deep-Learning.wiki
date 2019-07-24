@@ -1,6 +1,6 @@
-**Module 2 : ICP6**
+## **Module 2 : ICP6**
 
-**Overview:**
+## **Overview:**
 
 To discuss types and applications of Autoencoder.
 
@@ -21,7 +21,7 @@ Programming elements:
 
 5. Use case: Stacked autoencoder
 
-**Problem Given statement:**
+## **Problem Given statement:**
 
 1.Add one more hidden layer to autoencoder
 
@@ -31,7 +31,7 @@ Programming elements:
 
 4. plot lossand accuracy using the history object
 
-**Features:**
+## **Features:**
 
 Install Pycharm, python interpretor
 
@@ -41,15 +41,19 @@ Install matplot library
 
 **Code and Ouput Snippets:**
 
-**Task 1:** Adding a hidden layers to encoder
+### **Task 1:** Adding a hidden layers to encoder
 
 so here i have added two hidden layers of dense 128 & dense 64 to the encoder
 
 then from the encoder , the compression factor will be parsed along with the encoded output to the decoder
 
-**Task 2:** Visualizing the input, reconstructed and decoded ouptut
+### **Task 2:** Visualizing the input, reconstructed and decoded outtut
 
-**CODE for task 1, and task 2:**
+### **Task 4:** Plotting the graph for loss and accuracy using history callback. We are using history to the autoencoder.fit and plotting the graph using tensorboard
+
+
+
+**CODE for task 1,task 2 and task 4:**
 
 `from keras.layers import Input, Dense`
 
@@ -183,7 +187,10 @@ Loss and Accuracy:
 
 ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-%20ICP6/Documentation/Autoencoder_accuracy.PNG)
 
-**Task 3:** To the above source code we add a noise factor 0.5 and to visualize the denosing output from the autoencoder algorithm for fashion_mnist dataset, which provides the predicted images from the noised images
+### **Task 3:** To the above source code we add a noise factor 0.5 and to visualize the denosing output from the autoencoder algorithm for fashion_mnist dataset, which provides the predicted images from the noised images
+
+### **Task 4:** Plotting the graph for loss and accuracy using history callback. We are using history to the autoencoder.fit and plotting the graph using tensorboard
+
 
 **CODE:**
 
@@ -325,9 +332,6 @@ Loss and Accuracy:
 ![](https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-%20ICP6/Documentation/Denoised_Autoencoder_accuracy.PNG)
 
 ![](  https://github.com/SSravanthi/Python-Deep-Learning/blob/master/Module%202%20DL-%20ICP6/Documentation/Denoised_autoencoder_loss.PNG)
-
-
-**Task 4:** Plotting the graph for loss and accuracy using history callback. We are using history to the autoencoder.fit and plotting the graph using tensorboard
 
 
 **Reference:**
